@@ -36,7 +36,6 @@ DARWIN_SOURCES = frozenset({
     "mach-studio",
     "openchamber",
     "paseo",
-    "reason",
     "reflect-open",
     "rio",
     "unsloth",

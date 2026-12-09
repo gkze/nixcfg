@@ -167,8 +167,7 @@ to rebuild. Those pins stay in the closure, and the build correction is
 in tree. Comet rematerializes the mutable `comet_latest.dmg` hashes on
 Darwin prepare; Linux ARM reuses those hashes instead of prefetching R2.
 
-The app executable of Superconductor is `super.engineering`. The
-`CFBundleExecutable` of Reason is `Reason`. OpenCode 1.18 ships
+The app executable of Superconductor is `super.engineering`. OpenCode 1.18 ships
 `packages/cli/package.json` without the Effect updater service, so
 OpenChamber keeps the 1.x upgrade patch.
 

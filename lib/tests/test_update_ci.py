@@ -4438,11 +4438,7 @@ def test_pyupgrade_rewritten_modules_stay_ruff_formatted() -> None:
     Dropping ``from __future__ import annotations`` left two blanks after
     the module docstring. ruff format keeps exactly one.
     """
-    files = (
-        ROOT / "lib/github_actions/page_session.py",
-        ROOT / "packages/reason/updater.py",
-        ROOT / "packages/reason/updater_test.py",
-    )
+    files = (ROOT / "lib/github_actions/page_session.py",)
     for path in files:
         assert _blank_lines_after_module_docstring(path) == 1, path
     doc = jobs.certify.__doc__
@@ -4483,7 +4479,6 @@ def test_pr_quality_certify_covers_prepare_updater_contracts() -> None:
     assert "lib/tests/test_update_quarantine.py" in pytest_files
     assert "lib/tests/test_quarantine_fold.py" in pytest_files
     assert "lib/tests/test_overlay_lane_updaters.py" in pytest_files
-    assert "lib/tests/test_reason_package.py" in pytest_files
     assert "packages/linear-cli/updater_test.py" in pytest_files
 
 

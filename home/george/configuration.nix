@@ -265,7 +265,6 @@
         pica.package = pkgs.pica;
         postman.package = pkgs.postman;
         raycast.package = pkgs.raycast;
-        reason.package = pkgs.reason;
         rectangle.package = pkgs.rectangle;
         rex-beta = {
           package = pkgs.rex-beta;

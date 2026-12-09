@@ -1,9 +1,0 @@
-{
-  "hashes": {
-    "aarch64-darwin": "sha256-awZz5+otYRaCI1tDM2kIO0obaCPjtdSwgZyrAUCf01c="
-  },
-  "urls": {
-    "aarch64-darwin": "https://reasonmachines.com/api/desktop-download?arch=aarch64"
-  },
-  "version": "0.1.118"
-}
