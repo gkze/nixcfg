@@ -239,15 +239,15 @@ def test_emit_successful_command_hash_helpers(
     named_events = _collect_stream(
         lambda emit: compute_sri_hash(
             "demo",
-            "https://reasonmachines.com/api/desktop-download?arch=aarch64",
-            name="Reason_0.1.84_aarch64.dmg",
+            "https://example.com/api/download?arch=aarch64",
+            name="App_0.1.84_aarch64.dmg",
             config=resolve_config(subprocess_timeout=12),
             emit=emit,
         )
     )
     named_message = named_events[0].message
     assert named_message is not None
-    assert "--name Reason_0.1.84_aarch64.dmg" in named_message
+    assert "--name App_0.1.84_aarch64.dmg" in named_message
     assert prefetch_calls == [
         (
             "https://example.com/releases/Town%20Assistant-1.8-33.dmg",
@@ -256,8 +256,8 @@ def test_emit_successful_command_hash_helpers(
         ),
         ("https://example.com/app.dmg", None, 12),
         (
-            "https://reasonmachines.com/api/desktop-download?arch=aarch64",
-            "Reason_0.1.84_aarch64.dmg",
+            "https://example.com/api/download?arch=aarch64",
+            "App_0.1.84_aarch64.dmg",
             12,
         ),
     ]

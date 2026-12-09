@@ -2151,7 +2151,7 @@ def certify() -> None:
 
     39097503443: pyupgrade left an extra blank after that drop;
     Darwin ``format-python-ruff`` then rejected
-    ``lib/github_actions/page_session.py`` and ``packages/reason/updater*.py``.
+    ``lib/github_actions/page_session.py``.
     Run ruff format after pyupgrade, not pyupgrade alone.
 
     39113211468: Darwin certify pytest was 5979 passed / 1 skipped, then
